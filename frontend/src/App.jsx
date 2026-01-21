@@ -5,7 +5,7 @@ import StatsCard from './components/StatsCard';
 import LoadingSpinner from './components/LoadingSpinner';
 import './App.css';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001';
 
 const App = () => {
   const [products, setProducts] = useState([]);

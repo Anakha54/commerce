@@ -29,7 +29,7 @@ const ProductCard = ({ product, onStockUpdate, isUpdating }) => {
       </div>
       
       <div className="product-info">
-        <div className="price">${product.price.toFixed(2)}</div>
+        <div className="price">Rs{product.price.toFixed(2)}</div>
         <div className="stock-info">
           <span className="stock-label">Stock:</span>
           <span className={`stock-value ${isOutOfStock ? 'stock-out' : isLowStock ? 'stock-low' : ''}`}>
